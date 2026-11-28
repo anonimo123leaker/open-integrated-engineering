@@ -1,4 +1,4 @@
-# Caderno de Engenharia Integrada: Soluções de Código Aberto (Open Source Hardware & Materials)
+open-integrated-engineering
 
 Documentação técnica e protocolos de engenharia aberta focados em **síntese de grafeno puro**, **empacotamento de microchips 3D**, **armazenamento criogênico de hidrogênio**, **dessalinização solar** e **filtragem de microplásticos**. 
 
